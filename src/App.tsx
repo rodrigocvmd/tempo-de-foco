@@ -260,11 +260,11 @@ function App() {
 							<h2>Confirmar Reset</h2>
 							<p>Você tem certeza que deseja resetar todas as métricas do dia?</p>
 							<div className="modal-actions">
-								<button className="btn btn-cancel-pastel" onClick={() => setShowResetModal(false)}>
-									Cancelar
-								</button>
 								<button className="btn btn-confirm-pastel" onClick={handleReset}>
 									Confirmar
+								</button>
+								<button className="btn btn-cancel-pastel" onClick={() => setShowResetModal(false)}>
+									Cancelar
 								</button>
 							</div>
 						</div>
